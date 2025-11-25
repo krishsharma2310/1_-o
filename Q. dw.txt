@@ -1,0 +1,35 @@
+Q. what is inline, internal and external CSS?
+
+Q. explain the basic types of selectors (tag, class, id)
+
+Q. difference between class and id.
+
+Q. what is box model and types of box model?
+
+Q. difference between margin and padding.
+
+Q. what is box sizing and use case of box sizing border box?
+
+Q. How to make a perfect circle?
+
+Q. difference between absolute and relative?
+
+Q. difference between sticky and fixed positioning?
+
+Q. how to add google fonts?
+
+Q. what is z-index?
+
+Q. what is combinator and types of combinator?
+
+Q. difference between descendent selector and child selector
+
+Q. difference between adjacent sibling selector and general sibling selector?
+
+Q. What id display property . and explain types of it
+
+Q. d/w display block , inline, inline-block
+
+
+
+q

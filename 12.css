@@ -1,0 +1,24 @@
+p {
+  border: 10px black;
+  border-style: dashed;
+  padding: 20px;
+  background: linear-gradient( red, yellow, red);
+  font: 25px sans-serif;
+}
+
+.border-box {
+  background-clip: border-box;
+}
+
+.padding-box {
+  background-clip: padding-box;
+}
+
+.content-box {
+  background-clip: content-box;
+}
+
+.text {
+  background-clip: text;
+  color: rgba(0, 0, 0, 0.2);
+}

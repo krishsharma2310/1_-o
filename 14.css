@@ -1,0 +1,84 @@
+.block_1 {
+    margin: 20px;
+    padding: 10px 10px;
+    box-sizing: border-box;
+    display: block;
+    width: 100px;
+    height: 100px;
+    border: 2px;
+    border-radius: 20%;
+    background-color: pink;
+}
+
+.block_2 {
+    margin: 20px;
+    padding: 50px 50px;
+    box-sizing: border-box;
+    display: inline;
+    width: 200px;
+    height: 200px;
+    border: 2px;
+    border-radius: 20%;
+    background-color: red;
+}
+
+.block_3 {
+    margin: 20px;
+    padding: 50px 50px;
+    box-sizing: border-box;
+    display: inline-block;
+    width: 200px;
+    height: 200px;
+    border: 2px;
+    border-radius: 20%;
+    background-color: blue;
+}
+
+.block_4 {
+
+    padding: 50px 50px;
+    box-sizing: border-box;
+    width: 200px;
+    height: 200px;
+    border: 2px;
+    border-radius: 20%;
+    background-color: yellow;
+    font-size: 40px;
+}
+
+.bl4f {
+    display: flex;
+
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    /* /* 1.flex-start    2.end    3.flex-end    4.space-around    5.space-between    6.space-evenly    7.center * -- */
+    align-items: center;
+    height: 100vh;
+
+}
+
+.block_5 {
+    padding: 50px 50px;
+    box-sizing: border-box;
+    display: grid;
+    width: 200px;
+    height: 200px;
+    border: 2px;
+    border-radius: 20%;
+    background-color: green;
+}
+
+.block_6 {
+    padding: 50px 50px;
+    box-sizing: border-box;
+    display: none;
+    width: 200px;
+    height: 200px;
+    border: 2px;
+    border-radius: 20%;
+    background-color: brown;
+}
+
+h1 {
+    text-align: center;
+}
